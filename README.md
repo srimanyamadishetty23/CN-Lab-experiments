@@ -31,5 +31,8 @@ Server Output
 Client Output
 
 <img width="537" height="156" alt="image" src="https://github.com/user-attachments/assets/ebe0c1a9-0e48-42ce-87ab-7a5157bcd3d4" />
+EXPERIMENT 4
+<img width="1365" height="377" alt="image" src="https://github.com/user-attachments/assets/49816e40-4e99-45c4-832c-d364e0aaa96e" />
+<img width="1360" height="261" alt="Screenshot 2026-12-20 164543" src="https://github.com/user-attachments/assets/92771532-d7cd-4ad8-a6d4-f56642f280b3" />
 
 
